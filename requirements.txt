@@ -1,0 +1,29 @@
+# IBM HR Analytics - Python Dependencies
+
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=6.5.0
+ipython>=8.0.0
+ipykernel>=6.19.0
+
+# Additional Utilities
+openpyxl>=3.0.0        # For Excel file support
+xlrd>=2.0.0            # For reading older Excel formats
+python-dateutil>=2.8.0  # Date utilities
+
+# Optional: Google Colab Integration
+# google-colab            # Uncomment if running in Colab
+# google-auth>=2.0.0      # Uncomment if accessing Google Drive
+
+# Development Tools (Optional)
+# black>=22.0.0          # Code formatter
+# flake8>=5.0.0          # Linter
+# pytest>=7.0.0          # Testing framework
